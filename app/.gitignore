@@ -1,4 +1,5 @@
 # Secrets
+app/.env
 .env
 
 # Python cache files
