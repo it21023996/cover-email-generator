@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Vectorstore / database files
+vectorstore/
+vectorstore1/
